@@ -1,0 +1,39 @@
+{
+  "id": "视频-01",
+  "title": "Every Financial Crisis Explained in 10 Minutes",
+  "date": "2025-04-22",
+  "author": "Crayon Capital",
+  "column": "历史合集速览",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["金融危机", "经济史", "股市崩盘", "全球经济"],
+  "hook_type": "场景式+数据式",
+  "structure_pattern": "时间线+并列",
+  "source_types": ["公开史料", "经济数据", "历史事件记录"],
+  "word_count": 1369,
+  "duration": "10:53",
+  "views": 71000,
+  "chapters": [
+    {"t": "0:00", "title": "The Great Depression (1929-1939)"},
+    {"t": "2:37", "title": "The 1973 Oil Crisis"},
+    {"t": "4:55", "title": "The 2008 Global Financial Crisis"},
+    {"t": "7:23", "title": "The COVID-19 Pandemic (2020)"}
+  ],
+  "hook": {
+    "quote": "The Great Depression. On the morning of October 29th, 1929, the air in Wall Street was thick with tension. The once booming stock market, an unstoppable force of wealth and ambition, suddenly crumbled. Black Tuesday had arrived.",
+    "length_seconds": 25,
+    "devices": ["历史场景重现", "感官描绘 (air thick with tension)", "戏剧性时刻命名 (Black Tuesday)"]
+  },
+  "first_turn": {
+    "t": "0:00",
+    "quote": "But this wasn't just a bad day on Wall Street. It was the beginning of the worst economic catastrophe in modern history."
+  },
+  "sponsor": null,
+  "ending_type": "悬念+呼吁",
+  "ending_quote": "History has shown us again and again that no economy is immune. Crashes happen fast, recoveries are slow, and the lessons are often forgotten. So, the question is, what will trigger the next collapse? Make sure you're prepared. Hit subscribe and join us as we break down the past to predict the future",
+  "heat_peak": {
+    "t": "2:37",
+    "what_happens": "开始讲述1973年石油危机，刚进入第二个危机章节的开场"
+  },
+  "skits": "无，纯叙事口吻",
+  "notable": "平行四段式危机合集，每段结构一致：场景开场→机制展开→冲击扩散→应对结果。过渡简洁直接，章节标题即为过渡点。"
+}

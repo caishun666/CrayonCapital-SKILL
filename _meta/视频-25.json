@@ -1,0 +1,45 @@
+{
+  "id": "视频-25",
+  "title": "NVIDIA Explained Like You're 5",
+  "date": "2026-07-09",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["英伟达", "Jensen Huang", "GPU技术", "AI芯片", "科技竞争"],
+  "hook_type": "数据式+场景式",
+  "structure_pattern": "起-盛-衰三幕+时间线",
+  "source_types": ["公司历史", "产品发布记录", "具体金额数据", "人物决策场景", "虚构情景对话"],
+  "word_count": 2140,
+  "duration": "14:30",
+  "views": 928738,
+  "chapters": [
+    {"t": "0:00", "title": "Two Years Building the Wrong Chip"},
+    {"t": "5:43", "title": "The $500M Bet on PhD Students Nobody Wanted"},
+    {"t": "9:18", "title": "The 2012 Competition That Proved Jensen Right"},
+    {"t": "11:03", "title": "Blocked at Every Turn, $3 Trillion Valuation Anyway"}
+  ],
+  "hook": {
+    "quote": "This dishwasher boy built a $5 trillion empire from the table of a Denny's diner. He pitched the business plan over cheap coffee in 1992. And 34 years later, his company makes $20 million every single hour.",
+    "length_seconds": 18,
+    "devices": ["金额冲击", "反差对比（dishwasher boy vs $5 trillion）", "具体场景（Denny's diner）", "时间跨度"]
+  },
+  "first_turn": {
+    "t": "1:28",
+    "quote": "Graphics are going to change computing. Games are getting bigger. 3D is getting harder. CPUs can't carry this forever. Someone is going to build the chip for this new world. I think it should be us."
+  },
+  "sponsor": {
+    "start": "3:48",
+    "end": "5:20",
+    "brand": "BetterHelp",
+    "segue_quote": "Jensen, you might want to see this. He opens it, eyes wide. It's a massive 10% offer on the value of better help. Just kidding.",
+    "return_quote": "Hello. The money is coming. The reason the Sega CEO said yes had nothing to do with business logic. He just liked Jensen."
+  },
+  "ending_type": "反讽金句+收束",
+  "ending_quote": "As what he himself said, 'My will to survive exceeds everybody else's will to kill me.'",
+  "heat_peak": {
+    "t": "5:20",
+    "what_happens": "广告结束，回到正文：Sega CEO同意投资的消息抵达，Nvidia获得最后6个月存活时间"
+  },
+  "skits": "有 / 大量使用虚构对话再现关键决策时刻，如董事会讨论、Jensen与Sega会面、团队内部争论等",
+  "notable": "以濒死-复活循环为叙事节奏，每个章节都是生死关头；金额数据极具冲击力；用幽默化解技术复杂度（'10,000 interns'比喻GPU）"
+}

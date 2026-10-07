@@ -1,0 +1,39 @@
+{
+  "id": "视频-03",
+  "title": "The 2008 Financial Crisis Explained Like You're 5",
+  "date": "2025-06-15",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "ELI5机制科普",
+  "topic_tags": ["2008金融危机", "次贷危机", "房地产泡沫", "雷曼兄弟"],
+  "hook_type": "悬念式+数据式",
+  "structure_pattern": "机制拆解+时间线",
+  "source_types": ["公开史料", "经济数据", "虚构情景对话", "类比"],
+  "word_count": 1870,
+  "duration": "13:25",
+  "views": 2320000,
+  "chapters": [
+    {"t": "0:00", "title": "The Housing Hype Machine"},
+    {"t": "3:03", "title": "The Bubble Inflates – Greed, Leverage, and the Point of No Return"},
+    {"t": "6:56", "title": "The Collapse – When the Music Stopped"},
+    {"t": "9:47", "title": "The Rescue – Bailouts, Billions, and a Bucket of Rage"}
+  ],
+  "hook": {
+    "quote": "September 2008, a 158-year-old bank collapsed overnight. $600 billion gone. Retirement accounts vanish. Millions lose jobs. But what if I told you the real cause started with a lie so simple you could fit it on a billboard? Why rent when you can own?",
+    "length_seconds": 18,
+    "devices": ["数据堆叠冲击", "反常识反转 (simple lie)", "第二人称 (what if I told you)", "广告语引用作为症结"]
+  },
+  "first_turn": {
+    "t": "0:42",
+    "quote": "But don't worry, the Federal Reserve has a plan. Slash interest rates to basically zero. Boom. Money's cheap. Borrowing is easy."
+  },
+  "sponsor": null,
+  "ending_type": "收束+悬念",
+  "ending_quote": "The system survived, but trust burned to the ground. A generation grew up knowing when the banks mess up, they get rescued. When you mess up, you get wrecked. Because if 2008 taught us anything, it's that the next crisis doesn't look like the last one. It looks harmless, profitable, inevitable until it isn't.",
+  "heat_peak": {
+    "t": "0:04",
+    "what_happens": "开场数据冲击后的核心钩子：'But what if I told you the real cause started with a lie so simple...'"
+  },
+  "skits": "有，密集使用。贷款经纪人、银行职员、普通家庭、华尔街高管之间的讽刺对话，用日常语言解构复杂金融术语（ninja loan, AAA rating等）",
+  "notable": "ELI5系列首作，高密度类比（'selling your broken car to your dog'）和讽刺对话，将MBS、CDO等专业术语口语化。章节标题带感情色彩（Greed, Leverage, Rage）。"
+}

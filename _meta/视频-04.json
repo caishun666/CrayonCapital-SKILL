@@ -1,0 +1,40 @@
+{
+  "id": "视频-04",
+  "title": "The Rise of Paypal Explained Like You're 5",
+  "date": "2025-06-26",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["PayPal崛起", "硅谷创业", "互联网支付", "PayPal黑帮"],
+  "hook_type": "问题式+场景式",
+  "structure_pattern": "时间线",
+  "source_types": ["公开史料", "公司历史记录", "虚构情景对话", "类比"],
+  "word_count": 1791,
+  "duration": "12:35",
+  "views": 110000,
+  "chapters": [
+    {"t": "0:00", "title": "The Wild West of Dot-Com Boom"},
+    {"t": "2:48", "title": "FUSION & CHAOS: The Birth of PayPal"},
+    {"t": "5:41", "title": "THE PAYPAL CULTURE: Nerds, Chaos, and Geniuses"},
+    {"t": "7:20", "title": "ESCAPE VELOCITY: Going Public, Then Getting Bought"},
+    {"t": "10:36", "title": "THE AFTERMATH: How the Mafia Took Over Everything"}
+  ],
+  "hook": {
+    "quote": "What if I told you the world's most chaotic startup fist fight started with a guy trying to send money over a Palm Pilot and another guy who named his finance company after a corn site.",
+    "length_seconds": 11,
+    "devices": ["What if I told you", "荒诞对比 (Palm Pilot vs corn site)", "冲突预告 (fist fight)"]
+  },
+  "first_turn": {
+    "t": "0:46",
+    "quote": "But there's one huge problem. Online payments suck."
+  },
+  "sponsor": null,
+  "ending_type": "呼吁+悬念预告",
+  "ending_quote": "PayPal didn't start as some grand vision. It wasn't a sleek master plan. It was chaos. It was caffeine. It was a nerd army duct taping the future together in real time. Want to see how each member of the mafia changed the world after PayPal? Smash that like button, hit subscribe, and get ready because that story is even crazier.",
+  "heat_peak": {
+    "t": "10:24",
+    "what_happens": "PayPal黑帮成员逐一揭晓的高潮段落，列举Elon Musk, Peter Thiel等人后续成就"
+  },
+  "skits": "有，高频使用。创始人对话、工程师抗议、投资人荒诞决策、面试场景，营造硅谷创业的混乱感和智力竞技氛围",
+  "notable": "章节标题全大写英文+冒号副标题，视觉冲击力强。'PayPal Mafia'作为叙事高潮，从公司传记延伸到硅谷生态系统影响。使用'UFC matches'等格斗类比描述企业文化。"
+}

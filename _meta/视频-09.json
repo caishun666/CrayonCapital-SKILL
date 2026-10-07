@@ -1,0 +1,39 @@
+{
+  "id": "视频-09",
+  "title": "The Wolf of Wall Street Scam Explained Like You're 5",
+  "date": "2025-10-03",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["乔丹·贝尔福特", "华尔街之狼", "仙股拉高出货", "证券欺诈", "Stratton Oakmont", "犯罪名人化"],
+  "hook_type": "数据式+观点式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["法庭/监管记录", "人物原话", "当事人回忆录", "新闻报道", "虚构情景对话", "类比"],
+  "word_count": 2446,
+  "duration": "16:33",
+  "views": 4244687,
+  "chapters": [
+    {"t": "0:00", "title": "Origins of a Salesman: The Making of Jordan Belfort"},
+    {"t": "4:30", "title": "Stratton Oakmont: The Empire of Hype"},
+    {"t": "8:45", "title": "Cracks, Chaos, and the Chase"},
+    {"t": "12:54", "title": "The Fall and the Myth That Lived"}
+  ],
+  "hook": {
+    "quote": "He lied about $1 stock, made millions, and only served 22 months in jail. Then Hollywood turned his crimes into a blockbuster. This is the story of Jordan Belelfford, the man who scammed America and got rich again doing it. And the wildest part, people still cheer for him.",
+    "length_seconds": 18,
+    "devices": ["罪-利-罚三连（lied / made millions / only served 22 months）", "罪罚失衡反差", "'This is the story of' 句式", "道德挑衅（people still cheer for him）"]
+  },
+  "first_turn": {
+    "t": "2:52",
+    "quote": "But while others mourned, Jordan saw something else."
+  },
+  "sponsor": null,
+  "ending_type": "反讽金句+回扣开头",
+  "ending_quote": "Maybe that's why he got away with it. Because deep down, we never wanted him punished. We wanted to be him.",
+  "heat_peak": {
+    "t": "4:27",
+    "what_happens": "第一章末 'He'd found his kingdom, and he was ready to build an empire.' 转入第二章 '1989... Enter Danny Porish'，Stratton Oakmont 成立——紧接在近一分钟的冷电话推销 skit 之后，观众集中跳转/回看帝国开端。"
+  },
+  "skits": "有：少年卖冰、上门卖肉、以及一段约 1 分钟的完整冷电话推销独白（3:00-4:25），逐句复刻 'ground floor opportunity' 式话术；对话用来展示推销技巧本身，让观众亲身被'推销'一次。",
+  "notable": "结尾把矛头从人物转向观众（'we applauded... We wanted to be him'），把骗局叙事升维成对大众崇拜的批判；受害者被具体化为 'A teacher... a war veteran... a family' 三连，与 Belfort 狱中打网球、出书拍电影形成罪罚对照。"
+}

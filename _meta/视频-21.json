@@ -1,0 +1,45 @@
+{
+  "id": "视频-21",
+  "title": "Petrodollar Explained Like You're 5",
+  "date": "2026-04-30",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "地缘/体系解读",
+  "topic_tags": ["石油美元", "布雷顿森林体系", "基辛格", "沙特", "美元霸权", "货币体系"],
+  "hook_type": "数据式+观点式",
+  "structure_pattern": "机制拆解",
+  "source_types": ["历史事件", "经济机制分析", "案例对比（伊拉克、利比亚、委内瑞拉）", "储备货币数据", "地缘政治逻辑"],
+  "word_count": 1747,
+  "duration": "11:20",
+  "views": 295000,
+  "chapters": [
+    {"t": "0:00", "title": "The Desert Deal That Saved the Dollar"},
+    {"t": "3:13", "title": "How The Petrodollar Actually Works"},
+    {"t": "6:08", "title": "What Happens When You Say No"},
+    {"t": "8:54", "title": "The Machine Still Runs. But For How Long?"}
+  ],
+  "hook": {
+    "quote": "In 2025, the world bought $3 trillion worth of oil. Almost all of it was paid in one currency. Not because it was the strongest or most stable, but because of a secret deal made in a Saudi desert in 1974. It's called the petro dollar.",
+    "length_seconds": 20,
+    "devices": ["数据冲击($3 trillion)", "悬念铺设（秘密交易）", "反常识（非因强大而因协议）", "命名（petrodollar）"]
+  },
+  "first_turn": {
+    "t": "0:46",
+    "quote": "August 15th, 1971. President Richard Nixon walks onto television and said, 'I have directed Secretary Connelly to suspend temporarily the convertability of the dollar into gold.'"
+  },
+  "sponsor": {
+    "start": "4:40",
+    "end": "6:08",
+    "brand": "Incogni",
+    "segue_quote": "One thing that historians, economists, and geopolitical analysts all agree is essential to keep this system alive. It is incogn. Just kidding.",
+    "return_quote": "Now, back to the dollar."
+  },
+  "ending_type": "悬念+类比",
+  "ending_quote": "No single rival, yuan, euro, gold, crypto comes close to replacing it. But for the first time in 50 years, the machine has competition. Not one giant challenger, a thousand small ones. As a wise saying goes, ape alone, weak, apes together, strong. What a wonderful day.",
+  "heat_peak": {
+    "t": "6:04",
+    "what_happens": "解释美元制裁的恐怖威力：不只是失去货币，而是被踢出整个金融互联网，全球贸易、银行、支付系统全部瘫痪"
+  },
+  "skits": "有 - 基辛格与沙特国王谈判场景，用对话还原1974年沙漠交易的历史时刻",
+  "notable": "标准ELI5机制科普架构：历史起源→运作机制→反抗案例→崩溃前兆；用'循环'隐喻揭示石油美元自我强化机制；挑战者案例（萨达姆、卡扎菲、马杜罗）暗示'挑战帝国→帝国反击'模式；结尾用Planet of Apes梗暗示去美元化联盟的兴起"
+}

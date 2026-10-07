@@ -1,0 +1,45 @@
+{
+  "id": "视频-17",
+  "title": "Rockefeller: The First Confirmed Billionaire (And How He Did It)",
+  "date": "2026-02-28",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["洛克菲勒", "标准石油", "垄断史", "商业传记"],
+  "hook_type": "悬念式+数据式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["公开史料", "历史事件", "人物原话", "虚构情景对话", "新闻报道"],
+  "word_count": 3060,
+  "duration": "20:16",
+  "views": 1429293,
+  "chapters": [
+    {"t": "0:00", "title": "The Trap: Learning Not to Trust"},
+    {"t": "6:25", "title": "The War: Killing the Competition"},
+    {"t": "12:45", "title": "The Ghost: How to Own Everything"},
+    {"t": "15:51", "title": "The Leak: The Empire Shatters"}
+  ],
+  "hook": {
+    "quote": "This man controlled 90% of America's oil. And when the government shattered his empire to stop him, he actually became richer. This is the story of John D. Rockefeller, the most hated businessman who became the world's first billionaire.",
+    "length_seconds": 18,
+    "devices": ["悖论冲击", "数字权力", "'most hated'与'first billionaire'的极端反差"]
+  },
+  "first_turn": {
+    "t": "1:33",
+    "quote": "By 1849, Devil took his philosophy to its logical extreme. After being accused of sexual assault and facing mounting scrutiny, he fled to Canada and vanished completely. He took a new name, Dr. William Levston, married a second woman while still married to Eliza, and lived a double life for 50 years."
+  },
+  "sponsor": {
+    "start": "8:36",
+    "end": "10:22",
+    "brand": "Incogni",
+    "segue_quote": "You know, if a man were to slip here, fall out this window. All it would take is 6 seconds and he would quickly become a name in the Cleveland obituaries. To remove your name from public obituaries, use incogn.",
+    "return_quote": "Between February and March 1872, the massacre peaked. In one legendary 48 hour window, he swallowed six refineries one by one, door by door."
+  },
+  "ending_type": "反讽金句+收束",
+  "ending_quote": "As Rockefeller himself once put it, I believe the power to make money is a gift from God. And since I have been given it, I believe it is my duty to make money and steal more money and to use the money I make for the good of my fellow man according to the dictates of my conscience.",
+  "heat_peak": {
+    "t": "10:04",
+    "what_happens": "1872年克利夫兰大屠杀的高潮，48小时内吞并6家炼油厂，22家炼油厂中有22家投降的数字冲击"
+  },
+  "skits": "有 — Devil Bill教育儿子的'jump'场景、收购谈判中的窗口威胁、铁路大亨密谈、Ida Tarbell的调查独白，用于展示权力的暴力与伪装",
+  "notable": "四幕结构对应'Trap-War-Ghost-Leak'，每一幕都是权力策略的升级；Devil Bill的'father wound'作为心理动机贯穿全文；'Ledger A'作为反复出现的物件符号；最后用洛克菲勒自己的伪善金句结尾，形成讽刺回环"
+}

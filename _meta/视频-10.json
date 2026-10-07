@@ -1,0 +1,38 @@
+{
+  "id": "视频-10",
+  "title": "The Dot-Com Bubble Explained Like You're 5",
+  "date": "2025-10-27",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["互联网泡沫", "纳斯达克崩盘", "Pets.com", "亚马逊", "科技投资狂热", "基础设施遗产"],
+  "hook_type": "问题式+数据式",
+  "structure_pattern": "起-盛-衰三幕+对比式",
+  "source_types": ["市场数据", "公开史料", "新闻报道", "公司财务数据", "虚构情景对话", "类比"],
+  "word_count": 1749,
+  "duration": "12:08",
+  "views": 421663,
+  "chapters": [
+    {"t": "0:00", "title": "The Dot-Com Boom: The Hype Train Has No Brakes"},
+    {"t": "4:38", "title": "The Crash: When Reality Slapped the Future"},
+    {"t": "7:51", "title": "The Survival: Who Didn’t Die and Rebirth"}
+  ],
+  "hook": {
+    "quote": "What if I told you the internet almost died before it even began? This is the story of how the dot bubble wiped out $5 trillion, crushed thousands of startups, and accidentally paved the way for Amazon, Google, and everything you use today.",
+    "length_seconds": 15,
+    "devices": ["'What if I told you' 设问", "反常识（互联网差点夭折）", "金额冲击（$5 trillion）", "与观众当下挂钩（everything you use today）", "'This is the story of' 句式", "'Once upon a time' 童话腔进入正文"]
+  },
+  "first_turn": {
+    "t": "3:58",
+    "quote": "This time, it's different. Well, actually, it wasn't."
+  },
+  "sponsor": null,
+  "ending_type": "回扣开头+收束",
+  "ending_quote": "Not because of wild ideas or grand visions, but because a few stubborn builders refused to quit. The internet didn't die. It rebooted. And then it reshaped the world.",
+  "heat_peak": {
+    "t": "6:06",
+    "what_happens": "崩盘章节列举幸存巨头的跌幅：'It was a belief system. Amazon lost 95% of its market value. Yahoo's stock plummeted. eBay barely survived.'，随后接 Neopets 笑点；次高峰 0:05 为开场 $5 trillion 钩子。"
+  },
+  "skits": "有：拨号上网母子对话、toiletseater.com 路演拿 2 亿、'Money Madness' 财经节目戏仿、'Coming up next...' 新闻播报、遗留服务器机架 'Want to build something? After lunch.'——多为融资与媒体场景戏仿，讽刺集体狂热。",
+  "notable": "只有三章，第三章把'泡沫遗产=基础设施'作为翻转论点（'Like the Roman roads that outlived the empire'），把崩盘叙事改写成重生叙事；开场 $5 trillion 与正文 $1.7 trillion 口径不一致未作解释。Amazon.combomb、foosball tables 等素材与视频-11/12 互文复用。"
+}

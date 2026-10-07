@@ -1,0 +1,49 @@
+{
+  "id": "视频-30",
+  "title": "How BYD Actually Beat Tesla",
+  "date": "2026-09-08",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["比亚迪", "Wang Chuanfu", "电动车", "制造业逆袭", "中美竞争"],
+  "hook_type": "数据式+观点式",
+  "structure_pattern": "时间线+对比式",
+  "source_types": ["人物传记", "公司历史", "产品数据", "市场份额对比", "虚构情景对话", "名人原话（Buffett、Musk）"],
+  "word_count": 2442,
+  "duration": "16:40",
+  "views": 229658,
+  "chapters": [
+    {"t": "0:00", "title": "开篇：从电池厂到车企巨头"},
+    {"t": "0:45", "title": "孤儿Wang Chuanfu的求学之路"},
+    {"t": "2:23", "title": "1995：挑战日本电池垄断"},
+    {"t": "5:20", "title": "2003：收购汽车厂引发内讧"},
+    {"t": "8:22", "title": "F3模仿与学习策略"},
+    {"t": "9:04", "title": "Buffett的2.3亿美元赌注"},
+    {"t": "10:30", "title": "2020口罩转产与刀片电池"},
+    {"t": "13:39", "title": "超越Tesla与全球扩张"}
+  ],
+  "hook": {
+    "quote": "This is BYD, the third biggest car company on Earth. It sells more cars than Tesla and Ford worldwide and even Toyota in China. But 30 years ago, it didn't even make cars. It made batteries.",
+    "length_seconds": 15,
+    "devices": ["反差对比", "排名数据", "历史反转", "悬念设置"]
+  },
+  "first_turn": {
+    "t": "2:23",
+    "quote": "Batteries are everywhere. Demand is exploding and the entire global supply chain is controlled by three Japanese companies, Sano, Sony, Panasonic. Every year they raise the price and nobody pushes back. That's just how it works. Not for long."
+  },
+  "sponsor": {
+    "start": "3:06",
+    "end": "4:37",
+    "brand": "ChatLLM by Abacus AI",
+    "segue_quote": "And if it doesn't work, well, we can't know for sure. But what I can say with absolute confidence is we're sponsored by Chat LLM by Abacus AI.",
+    "return_quote": "Trust me, your wallet will thank you. Okay, back to the video."
+  },
+  "ending_type": "收束+金句",
+  "ending_quote": "Wong didn't beat Tesla at Tesla's game. He invented a different one entirely. Tesla sold Aspiration, a $50,000 car for people who wanted to feel like the future. BYD sold the Seagull, a $10,000 electric car that simply works for everyone in every market on every continent. As a wise man once said, 'The stone that the builders rejected has become the cornerstone.'",
+  "heat_peak": {
+    "t": "0:06",
+    "what_happens": "开篇数据冲击：BYD已成为全球第三大车企，超越Tesla和Ford"
+  },
+  "skits": "有 / 大量对话：Wang与表兄借钱、管理层反对收购、Musk嘲笑BYD片段、底特律车企恐慌、Warren Buffett与Charlie Munger讨论等",
+  "notable": "逆袭叙事经典案例（孤儿-电池-汽车-超越Tesla）；穷人制造哲学贯穿始终（用人替代机器）；刀片电池钉刺实验成为转折点；结尾'aspiration vs. works'对比升华主题"
+}

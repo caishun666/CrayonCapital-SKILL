@@ -1,0 +1,39 @@
+{
+  "id": "视频-05",
+  "title": "Bitcoin Explained Like You're 5",
+  "date": "2025-07-12",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "ELI5机制科普",
+  "topic_tags": ["比特币", "加密货币", "区块链", "去中心化金融"],
+  "hook_type": "场景式+观点式",
+  "structure_pattern": "总-分-总",
+  "source_types": ["公开史料", "技术机制说明", "人物原话", "虚构情景对话", "类比"],
+  "word_count": 1331,
+  "duration": "10:14",
+  "views": 129802,
+  "chapters": [
+    {"t": "0:00", "title": "The Spark — Bitcoin's Genesis Story"},
+    {"t": "2:26", "title": "The Machine — How Bitcoin Actually Works"},
+    {"t": "4:18", "title": "The Believers — Bitcoin's Investment Thesis"},
+    {"t": "6:41", "title": "The Doubt — Bitcoin's Critics & Stress Tests"}
+  ],
+  "hook": {
+    "quote": "It's 2008. The financial system was imploding. Sir, Lemon Brothers just collapsed. The Fed's emergency line is busy. Relax, people. My bonus is guaranteed. Sir, millions are losing their homes and my watch is still shiny. Priorities.",
+    "length_seconds": 18,
+    "devices": ["历史场景重现 (2008)", "讽刺对话 (高管冷漠)", "道德反差 (bonus vs homes)", "紧迫感堆叠"]
+  },
+  "first_turn": {
+    "t": "0:44",
+    "quote": "Then, on October 31st, 2008, an anonymous hacker named Satoshi Nakamoto dropped a bomb disguised as a PDF. What if money but no banks?"
+  },
+  "sponsor": null,
+  "ending_type": "自然结束+悬念",
+  "ending_quote": "So, what's Bitcoin's superpower? Not perfection. Survival. Test after test, threat after threat, it's still here. Maybe that's the point. Or maybe Thank you for watching. Hey. Hey. Hey.",
+  "heat_peak": {
+    "t": "0:03",
+    "what_happens": "开场2008金融危机讽刺对话场景，华尔街高管的冷漠与民众苦难对比"
+  },
+  "skits": "有，持续使用。2008危机对话、政府印钞场景、巴菲特批评、比特币支持者辩论，用人物对话展现技术争议和观点对立",
+  "notable": "正反双面结构，'The Believers'与'The Doubt'章节对称呈现投资论点与批评声音。结尾突然中断（'Or maybe Thank you...'），像是被打断的思考，符合去中心化的未完成性主题。"
+}

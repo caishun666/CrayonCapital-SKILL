@@ -1,0 +1,46 @@
+{
+  "id": "视频-18",
+  "title": "The Worst Time to be Rich as a Human",
+  "date": "2026-03-09",
+  "author": "Crayon Capital",
+  "column": "历史合集速览",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["财富史", "阶级对比", "历史讽刺", "现代性批判"],
+  "hook_type": "场景式+问题式",
+  "structure_pattern": "合集并列+对比式",
+  "source_types": ["公开史料", "虚构情景对话", "类比", "文化细节描写"],
+  "word_count": 3028,
+  "duration": "20:28",
+  "views": 489522,
+  "chapters": [
+    {"t": "0:00", "title": "Ancient Egypt: When Rich Meant Hot and Dead"},
+    {"t": "5:57", "title": "Roman Empire: When Rich Meant Dangerous"},
+    {"t": "9:45", "title": "Medieval Era: When Rich Meant Drafty"},
+    {"t": "13:12", "title": "Gilded Age: When Rich Meant Excessive"},
+    {"t": "16:27", "title": "Modern Era: When Rich Became Invisible"}
+  ],
+  "hook": {
+    "quote": "Close your eyes. You're rich. Filthy rich. The kind of rich where you don't ask prices, you just buy things. Now open them. Plot twist. You're standing in ancient Egypt, 2000 BC. Your mansion is a mud hut, and your bathroom is a hole in the dirt, but you own 50 slaves and eat meat. By Egyptian standards, you're basically Jeff Bezos.",
+    "length_seconds": 30,
+    "devices": ["第二人称代入", "时空穿越", "反差冲击", "现代类比"]
+  },
+  "first_turn": {
+    "t": "0:51",
+    "quote": "But here's the question that'll break your brain. Which version of rich actually feels better? Let's take a journey through five eras of extreme wealth and discover something shocking. Being rich has always sucked in ways you'd never expect."
+  },
+  "sponsor": {
+    "start": "3:48",
+    "end": "5:29",
+    "brand": "Chat LLM by Abacus AI",
+    "segue_quote": "All it took was one small bite, and your child would quickly become history. To consolidate your history, you can use Chat LLM by Abacus AI.",
+    "return_quote": "Okay, back to the video. That was Egyptian wealth. You spend your whole life building a tomb, stocking it with snacks for the afterlife because deep down you know this life it sucks."
+  },
+  "ending_type": "悲剧式+哲学收束",
+  "ending_quote": "You've optimized the temperature, nutrition, and your net worth. You have conquered the physical world that broke the pharaohs. But as you lay there staring at the ceiling, you realize the one thing you couldn't optimize, an empty heart.",
+  "heat_peak": {
+    "t": "5:25",
+    "what_happens": "埃及章节结尾的转场句，'至少你只需担心一个神王，下一个时代危险来自晚宴客人'，承上启下的叙事张力"
+  },
+  "skits": "有 — 每个时代都有密集的主仆对话、权力者的焦虑独白、暴民威胁场景，用第二人称'You'让观众成为受害者",
+  "notable": "五幕平行结构，每个时代用'物质进步 vs 精神痛苦'的反讽框架；现代章节的'invisible wealth'概念是全文高潮，从埃及的'god king想被看见'到2025年的'隐形诅咒'形成历史闭环；大量感官细节（木枕头、海绵棒、冰冷石洞）强化沉浸感"
+}

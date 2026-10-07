@@ -1,0 +1,44 @@
+{
+  "id": "视频-19",
+  "title": "Margin Call Scandal Explained Like You're 5",
+  "date": "2026-03-30",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["2008金融危机", "次贷危机", "华尔街", "风险管理", "抵押贷款证券化", "雷曼兄弟"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "时间线+三幕",
+  "source_types": ["电影改编情节", "历史金融事件", "虚构情景对话", "数据（GDP、资产规模）", "类比（天气预报、香肠）"],
+  "word_count": 2065,
+  "duration": "13:44",
+  "views": 373597,
+  "chapters": [
+    {"t": "0:00", "title": "THE LIE EVERYONE BELIEVED"},
+    {"t": "3:25", "title": "THE BOMB"},
+    {"t": "9:34", "title": "THE FIRE SALE"}
+  ],
+  "hook": {
+    "quote": "September 2008, Peter drops a bomb. Jesus, we're screwed. $1.2 trillion in assets would be worth zero in no time. This is the story of the greatest financial collapse and how it unravels within 24 hours.",
+    "length_seconds": 16,
+    "devices": ["金额冲击($1.2 trillion)", "时间紧迫感(24小时)", "This is the story of", "宣告式开头"]
+  },
+  "first_turn": {
+    "t": "2:23",
+    "quote": "To understand why this tiny USB drive was about to bring down the global economy, you need to understand the lie that built it."
+  },
+  "sponsor": {
+    "start": "4:14",
+    "end": "4:57",
+    "brand": "Incogni",
+    "segue_quote": "Inside his computer, they discover this massive 60% discount to the intrinsic value on incogn. Just kidding.",
+    "return_quote": "Now, back to the real finding his colleagues gathered."
+  },
+  "ending_type": "反讽金句+哲学收束",
+  "ending_quote": "That it's all just a cycle? No. Right, no wrong, just reaction. Mhm. I'll stay. Not because of your speech, because I need the money.",
+  "heat_peak": {
+    "t": "5:14",
+    "what_happens": "讲解VaR风险模型的致命缺陷：只能预测99%的正常日子，无法预测1%的灾难性异常事件"
+  },
+  "skits": "有 - 多处角色对话推进叙事（Eric与Peter交接、Sam与John对峙、交易员打电话卖毒资产），用于展现道德困境",
+  "notable": "改编自电影Margin Call，用24小时倒计时结构营造紧张感；通过火灾清仓（Fire Sale）隐喻揭示华尔街道德崩塌；结尾用John Tuld的犬儒主义哲学收束，暗示系统性腐败无解"
+}

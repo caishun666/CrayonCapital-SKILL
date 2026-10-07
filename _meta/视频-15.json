@@ -1,0 +1,45 @@
+{
+  "id": "视频-15",
+  "title": "5000 Years of Gold Explained in 16 Minutes",
+  "date": "2026-01-30",
+  "author": "Crayon Capital",
+  "column": "历史合集速览",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["黄金史", "货币体系演变", "金本位制", "通货膨胀"],
+  "hook_type": "问题式+场景式",
+  "structure_pattern": "时间线+总-分-总",
+  "source_types": ["公开史料", "经济数据", "历史事件", "虚构情景对话", "类比"],
+  "word_count": 2497,
+  "duration": "16:06",
+  "views": 161486,
+  "chapters": [
+    {"t": "0:00", "title": "Why Gold Became Money"},
+    {"t": "5:25", "title": "Gold Adventures Across the World"},
+    {"t": "9:42", "title": "When Gold Became the World's Money"},
+    {"t": "13:16", "title": "Gold After Money Died"}
+  ],
+  "hook": {
+    "quote": "This is gold. For 5,000 years, humans have killed for this, died for it, built empires around it. Yet, it's literally just a shiny rock. Why does everyone want it?",
+    "length_seconds": 15,
+    "devices": ["问题式引导", "反常识反差", "时间尺度压缩", "'literally just'降格修辞"]
+  },
+  "first_turn": {
+    "t": "0:41",
+    "quote": "Okay, now that we've covered ourselves in gold, let's figure out why we actually want this stuff. The real answer involves understanding what makes something valuable."
+  },
+  "sponsor": {
+    "start": "5:26",
+    "end": "7:02",
+    "brand": "Lingopie",
+    "segue_quote": "To even ask for directions, the Spanish had to rely on stupid hand gestures and desperate charades. Back then, learning a language meant years of grueling work until your brain melted. And honestly, it sucked. Luckily, we now have today's sponsor, Lingapai.",
+    "return_quote": "Now back to the video. The Aztecs and Incas had been mining gold for centuries and used it for art, jewelry, and religious ceremonies."
+  },
+  "ending_type": "回扣开头+悬念",
+  "ending_quote": "People thought gold was finished after the gold standard ended. Instead, gold went up 100 times. One man said it best in 1912. Gold is money. Everything else is credit.",
+  "heat_peak": {
+    "t": "7:01",
+    "what_happens": "西班牙征服者抢劫美洲黄金的情景对话，神庙雕像被熔化成金条的文化毁灭时刻"
+  },
+  "skits": "有 — 古埃及法老、炼金术士、罗马皇帝、加州淘金者、尼克松总统等跨时代角色对话，用于展示每个历史节点的决策逻辑",
+  "notable": "典型的历史合集速览模式，16分钟跨越5000年，每个时代用2-3分钟浓缩；用'货币属性'作为分析框架贯穿全文；1971年布雷顿森林体系崩溃作为转折点，最后回到央行囤金的当代悖论，形成历史循环叙事"
+}

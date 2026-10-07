@@ -1,0 +1,45 @@
+{
+  "id": "视频-20",
+  "title": "Iran War Explained Like You're 5",
+  "date": "2026-04-19",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "地缘/体系解读",
+  "topic_tags": ["伊朗战争", "霍尔木兹海峡", "石油政治", "石油美元", "无人机战争", "军事不对称"],
+  "hook_type": "场景式+数据式",
+  "structure_pattern": "总-分-总",
+  "source_types": ["假想战争情景", "地缘政治分析", "军事装备数据对比", "predictive history引用", "经济数据（油价、保费）"],
+  "word_count": 1843,
+  "duration": "12:10",
+  "views": 174743,
+  "chapters": [
+    {"t": "0:00", "title": "The Strike"},
+    {"t": "2:25", "title": "Why Iran Bombed Dubai Instead of Washington"},
+    {"t": "4:07", "title": "The Chokepoint"},
+    {"t": "7:48", "title": "Why America Can't Afford to Win"}
+  ],
+  "hook": {
+    "quote": "February 2026, the United States kills Iran's Supreme Leader. 900 air strikes, air force shredded, navy sunk, total military victory. 4 weeks later, oil hits $126. Dubai is evacuating. And the dead leader son sends one message. The straight stays closed.",
+    "length_seconds": 22,
+    "devices": ["反差冲击（军事胜利vs经济灾难）", "时间跳跃", "数据冲击（900空袭、$126油价）", "宣判式收束（海峡关闭）"]
+  },
+  "first_turn": {
+    "t": "0:49",
+    "quote": "This is how the strongest military on Earth won a war it couldn't afford to finish."
+  },
+  "sponsor": {
+    "start": "4:43",
+    "end": "5:51",
+    "brand": "Chat LLM by Abacus.AI",
+    "segue_quote": "All it took was one press, and the ship quickly became history. To consolidate your history, you can use Chat LLM by abacus.ai.",
+    "return_quote": "Back to the video."
+  },
+  "ending_type": "悬念+金句",
+  "ending_quote": "But what happens when someone stops being afraid? As a wise man once said, 'An empire founded by war has to maintain itself by war.'",
+  "heat_peak": {
+    "t": "5:55",
+    "what_happens": "讲解霍尔木兹海峡的地缘重要性：20%世界石油通过21英里宽的狭窄水道，伊朗一旦关闭即可切断全球能源动脉"
+  },
+  "skits": "无明显角色对话",
+  "notable": "2026年假想战争情景，用不对称战争（$20k无人机vs$4M导弹）揭示美国军事霸权的经济软肋；核心论点来自predictive history频道；反讽语气贯穿全文（'Good job, guys. Really nailed it.'）"
+}

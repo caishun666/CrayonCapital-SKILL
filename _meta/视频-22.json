@@ -1,0 +1,45 @@
+{
+  "id": "视频-22",
+  "title": "The Economic Secret of WW2",
+  "date": "2026-05-23",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["二战经济", "大萧条", "布雷顿森林体系", "凯恩斯主义", "金本位", "通货膨胀"],
+  "hook_type": "场景式+数据式",
+  "structure_pattern": "时间线+对比式",
+  "source_types": ["历史事件与日期", "经济数据（失业率、GDP占比）", "经济学家预测引用", "历史人物原话（尼克松、戴高乐）", "虚构家庭Jeff叙事线"],
+  "word_count": 1990,
+  "duration": "13:21",
+  "views": 55340,
+  "chapters": [
+    {"t": "0:00", "title": "The War That 'Saved' America"},
+    {"t": "1:55", "title": "GDP Was Booming. Yet, People Were Starving?"},
+    {"t": "4:46", "title": "The Meeting That Rebuilt the World Economy"},
+    {"t": "9:32", "title": "The Day Money Stopped Meaning Anything"}
+  ],
+  "hook": {
+    "quote": "October 29th, 1929. Black Tuesday. The stock market dropped by 12% in a single day. Fortunes vanished in hours. Banks collapsed in waves. Businesses shut down. By 1933, 25% Americans had no job.",
+    "length_seconds": 16,
+    "devices": ["历史日期锚定", "数据冲击（12%、25%）", "灾难堆叠", "时间跳跃"]
+  },
+  "first_turn": {
+    "t": "1:34",
+    "quote": "And overnight, everything changed. Factories that had been gathering dust roared back to life. But now, they were building tanks instead of tractors."
+  },
+  "sponsor": {
+    "start": "6:16",
+    "end": "7:47",
+    "brand": "Chat LLM by Abacus.AI",
+    "segue_quote": "Bad time for the economy. Good time for the sponsor break.",
+    "return_quote": "Back to the video."
+  },
+  "ending_type": "悬念+金句",
+  "ending_quote": "Every time somebody questioned whether this was sustainable, someone would drag out the same old line. While World War II proved government spending fixes the economy, no it didn't. As a wise man once said, 'There is no subtler, no sureer means of overturning the existing basis of society than to debauch the currency.'",
+  "heat_peak": {
+    "t": "7:48",
+    "what_happens": "回归正片，开始讲述人们饥饿、通胀失控如何导致希特勒、墨索里尼崛起的历史转折点"
+  },
+  "skits": "有 - Jeff家庭对话展现战时配给制的荒谬（GDP繁荣但饿肚子）；经济学家萨缪尔森等人的预测对话；戴高乐与美国的黄金兑换场景",
+  "notable": "反凯恩斯主义叙事：用战后支出骤降却经济繁荣的事实驳斥'政府支出拯救经济'神话；核心论点是稳定货币（金本位/布雷顿森林）才是真正基础；用Jeff虚构家庭作为贯穿线索人性化宏观经济变迁；1971尼克松关闭黄金窗口是全文转折点"
+}

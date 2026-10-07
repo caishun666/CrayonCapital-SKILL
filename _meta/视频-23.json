@@ -1,0 +1,44 @@
+{
+  "id": "视频-23",
+  "title": "VOC: The $7.9 Trillion Company You've Never Heard Of",
+  "date": "2026-06-24",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["荷兰东印度公司", "殖民主义", "香料贸易", "垄断", "种族灭绝", "股份制"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "起-盛-衰三幕",
+  "source_types": ["历史事件与年份", "公司数据（资产、船只、员工数）", "历史人物（Cornelis Deoutman、Jan Peterson Cohen）", "种族灭绝数据", "经济机制分析"],
+  "word_count": 2178,
+  "duration": "15:38",
+  "views": 168149,
+  "chapters": [
+    {"t": "0:00", "title": "The Spice Craze That Built VOC"},
+    {"t": "4:43", "title": "Securing Monopoly Through Massacre"},
+    {"t": "9:48", "title": "The Rise, Corruption, and Collapse of VOC"}
+  ],
+  "hook": {
+    "quote": "This company was worth $7.9 trillion, bigger than Apple and Microsoft combined. It had its own army, its own laws, and the power to execute anyone who got in the way. It controlled the world for two centuries. And today, almost nobody can name it.",
+    "length_seconds": 20,
+    "devices": ["数据冲击($7.9T vs科技巨头)", "权力对比", "历史遗忘悖论", "悬念铺设（无人知晓）"]
+  },
+  "first_turn": {
+    "t": "1:34",
+    "quote": "The cargo barely paid for the costs, but they didn't care about the profits yet. They looked at the map and smiled because the route was real."
+  },
+  "sponsor": {
+    "start": "6:18",
+    "end": "7:47",
+    "brand": "Trauma (商标注册服务)",
+    "segue_quote": "All it took was one sudden move. and Verhovven and his men quickly became history. To protect your history, use trauma.",
+    "return_quote": "Back to the video."
+  },
+  "ending_type": "收束+回扣",
+  "ending_quote": "The first corporate empire and one of history's most efficient machines for turning human suffering into dividends. As John Peterson Cohen once said, 'We cannot make trade without war, nor war without trade.'",
+  "heat_peak": {
+    "t": "7:43",
+    "what_happens": "Jan Peterson Cohen下令班达群岛大屠杀：14,000土著居民仅剩1,000人，44名村长老被公开斩首，为垄断肉豆蔻进行种族清洗"
+  },
+  "skits": "有 - 多处对话：荷兰商人与爪哇人谈判失败；Cohen与董事会冷血讨论利润vs人命；腐败VOC员工的私货对话",
+  "notable": "标准三幕企业传记：寻路冒险（Deoutman悲惨航行）→暴力垄断（Cohen班达大屠杀）→腐败崩溃（内部贪污+英法竞争）；用黑色幽默处理殖民暴行（'diplomacy works. It did not work.'）；结尾揭露荷兰历史教育对VOC罪行的长期掩盖；IPO、股份制诞生的讽刺叙事"
+}

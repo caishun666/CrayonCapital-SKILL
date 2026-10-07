@@ -1,0 +1,48 @@
+{
+  "id": "视频-28",
+  "title": "How Elon Musk Actually Became a Trillionaire",
+  "date": "2026-08-11",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["Elon Musk", "SpaceX", "Tesla", "创业史", "未来科技"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["人物传记", "公司历史", "具体金额数据", "产品发布记录", "虚构情景对话"],
+  "word_count": 2736,
+  "duration": "19:10",
+  "views": 254629,
+  "chapters": [
+    {"t": "0:00", "title": "开篇：万亿富翁的诞生"},
+    {"t": "0:45", "title": "南非童年与移民加拿大"},
+    {"t": "3:03", "title": "Zip2与PayPal的双重被解雇"},
+    {"t": "6:55", "title": "SpaceX与Tesla的生死赌注"},
+    {"t": "10:34", "title": "火箭回收与Starlink"},
+    {"t": "13:11", "title": "Twitter收购与AI竞赛"},
+    {"t": "15:38", "title": "SpaceX IPO与万亿估值"}
+  ],
+  "hook": {
+    "quote": "June 2026, SpaceX goes public and Elon Musk becomes the first trillionaire in human history. The second richest person on Earth is worth roughly 300 billion. And here's the thing. If you have $1 in your pocket, you are closer to him than he is to Elon.",
+    "length_seconds": 20,
+    "devices": ["金额冲击", "财富对比可视化", "悬念铺设", "具体时间锚点"]
+  },
+  "first_turn": {
+    "t": "2:17",
+    "quote": "His mother was Canadian-born, so he used that connection, got a Canadian passport, packed one bag, and left."
+  },
+  "sponsor": {
+    "start": "5:18",
+    "end": "6:02",
+    "brand": "ZocDoc",
+    "segue_quote": "When the plane landed, his phone lit up. Your dentist appointment is confirmed. Huh? Just kidding. That's actually from Zachdoc, today's video sponsor.",
+    "return_quote": "Thank you to Zachdoc for sponsoring today's video and for helping us all take better care of our health. Okay, back to Elon's phone. You have been fired again."
+  },
+  "ending_type": "回扣开头+诗意收束",
+  "ending_quote": "At 12, he built a space game about aliens, ray guns, and saving the world, and sold it for $500. That 500 now became a trillion. Now we wait and see if the kid actually reaches Mars.",
+  "heat_peak": {
+    "t": "6:37",
+    "what_happens": "SpaceX第四次发射前，Elon面临破产，必须在SpaceX和Tesla之间选择，最终决定分钱给两家"
+  },
+  "skits": "有 / 大量虚构对话：童年欺凌、投资人会议、火箭团队庆祝、Trump竞选讨论等",
+  "notable": "双线叙事（被解雇史+创业史）；2008年濒死时刻是全片高潮；结尾回扣12岁卖游戏形成完美闭环；未来时态叙事（2026年IPO）增强故事感"
+}

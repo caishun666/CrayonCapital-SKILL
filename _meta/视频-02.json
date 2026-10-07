@@ -1,0 +1,39 @@
+{
+  "id": "视频-02",
+  "title": "How One Man Pulled Off a $65 Billion Scam",
+  "date": "2025-05-08",
+  "author": "Crayon Capital",
+  "column": "企业泡沫与骗局解密",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["庞氏骗局", "金融诈骗", "伯纳德·麦道夫", "华尔街丑闻"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "起-盛-衰三幕",
+  "source_types": ["法庭/监管记录", "新闻报道", "人物原话", "虚构情景对话"],
+  "word_count": 1670,
+  "duration": "11:33",
+  "views": 210000,
+  "chapters": [
+    {"t": "0:00", "title": "The Illusion of Legitimacy"},
+    {"t": "3:16", "title": "The Engine of the Ponzi"},
+    {"t": "6:37", "title": "The Day the Lie Died"},
+    {"t": "9:04", "title": "How It Changed Everything"}
+  ],
+  "hook": {
+    "quote": "December 2008, Bernie Maidoff drops a bomb. It's all a lie, one big lie. $65 billion, zero trades. This is the story of history's greatest financial illusion and how it unraveled in a single sentence.",
+    "length_seconds": 15,
+    "devices": ["人物原话引用", "金额冲击 ($65 billion)", "This is the story of...", "反差 (illusion vs single sentence)"]
+  },
+  "first_turn": {
+    "t": "0:00",
+    "quote": "To understand the con, you have to understand the man and how he built trust before he broke it."
+  },
+  "sponsor": null,
+  "ending_type": "呼吁+回扣开头",
+  "ending_quote": "The story of Bernie Maidoff isn't just about fraud. It's about trust. about how easily a well-tailored lie can seduce even the smartest people in the room. And maybe, just maybe, the next time someone promises you the world with no risk, you'll remember the man who already sold it. One lie at a time.",
+  "heat_peak": {
+    "t": "6:37",
+    "what_happens": "2008年骗局崩溃的高潮时刻，开始讲述麦道夫向儿子坦白'It's all one big lie'"
+  },
+  "skits": "有，大量虚构对话场景：投资者吹嘘、麦道夫装傻、监管机构失职的讽刺性对话，用于揭示系统性失败",
+  "notable": "三幕剧结构清晰（建立信任→运作机制→崩溃余波），反讽语调贯穿全篇，用'financial Fight Club'等类比将复杂骗局通俗化。"
+}

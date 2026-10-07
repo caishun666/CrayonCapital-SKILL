@@ -1,0 +1,44 @@
+{
+  "id": "视频-13",
+  "title": "The Man Who Built Singapore in One Generation",
+  "date": "2025-12-27",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["李光耀", "新加坡崛起", "地缘政治", "经济奇迹"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["公开史料", "政策记录", "人物原话", "虚构情景对话"],
+  "word_count": 2456,
+  "duration": "16:08",
+  "views": 1074731,
+  "chapters": [
+    {"t": "0:00", "title": "From Fishing Village to British Crown Jewel"},
+    {"t": "4:12", "title": "The Island With No Resources… and All the Problems"},
+    {"t": "10:20", "title": "The Rapid Transformation: From Third World to First"}
+  ],
+  "hook": {
+    "quote": "Singapore went from a tiny island with zero resources to one of the richest countries on Earth in just 50 years. The average person there is wealthier than the average American. But in 1965, everyone thought Singapore was dead.",
+    "length_seconds": 20,
+    "devices": ["反常识反差", "时间压缩", "数据冲击", "悬念设置"]
+  },
+  "first_turn": {
+    "t": "0:47",
+    "quote": "So, how did they pull this off? Well, before we get to the insane comeback story, let's rewind and see how they got into this mess in the first place."
+  },
+  "sponsor": {
+    "start": "3:01",
+    "end": "4:12",
+    "brand": "NordVPN",
+    "segue_quote": "Which brings me to something you're probably doing right now. See, right now, someone could be watching everything you do online. And just like the British, you probably don't even see them coming.",
+    "return_quote": "Now, where were we during the Japanese occupation?"
+  },
+  "ending_type": "收束+呼吁",
+  "ending_quote": "So the next time you hear someone say something is impossible, just remember Singapore was supposed to be impossible, too.",
+  "heat_peak": {
+    "t": "7:11",
+    "what_happens": "李光耀在电视上哭泣的情景描述，新加坡被踢出马来西亚后的绝望时刻"
+  },
+  "skits": "有 — 大量对话式情景重现，从英国军官、李光耀与内阁成员、到与马来西亚总理的外交对峙，用于推动叙事节奏和戏剧张力",
+  "notable": "用创业公司类比国家建设（'a corporate startup disguised as a country'），将地缘政治危机转化为产品设计问题（water, defense, housing 逐一拆解），李光耀的'Asian values'论述被完整呈现但保持中立评价"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "视频-06",
+  "title": "The $63 BILLION Company That Sold Nothing",
+  "date": "2025-07-19",
+  "author": "Crayon Capital",
+  "column": "企业泡沫与骗局解密",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["安然丑闻", "会计欺诈", "企业治理", "华尔街丑闻"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "起-盛-衰三幕",
+  "source_types": ["法庭/监管记录", "公司财报数据", "新闻报道", "人物原话", "虚构情景对话"],
+  "word_count": 1910,
+  "duration": "13:12",
+  "views": 980948,
+  "chapters": [
+    {"t": "0:00", "title": "The Image – How Enron Sold the Future"},
+    {"t": "2:48", "title": "The Mask – How Enron Hid the Truth in Plain Sight"},
+    {"t": "6:12", "title": "The Cracks – What Happens When People Start Asking Questions"},
+    {"t": "9:51", "title": "The Fallout – How One Lie Took Down a System"}
+  ],
+  "hook": {
+    "quote": "December 2001, America's seventh largest company files for bankruptcy. $63 billion gone. Thousands of employees wiped out. Wall Street shocked. But not because it happened. Because no one could explain how.",
+    "length_seconds": 16,
+    "devices": ["时间+地位标签", "数据三连击", "But转折制造悬念", "认知空白 (couldn't explain how)"]
+  },
+  "first_turn": {
+    "t": "0:00",
+    "quote": "This is the story of Enron. The company that sold nothing, made billions, and then imploded while everyone clapped."
+  },
+  "sponsor": null,
+  "ending_type": "收束+金句",
+  "ending_quote": "This wasn't just a story about Enron. It was a story about belief, about illusion, about what happens when the world wants to believe in something so badly that they stop asking questions. As someone once said, 'A lie can travel halfway around the world while the truth is still putting on its shoes.'",
+  "heat_peak": {
+    "t": "6:24",
+    "what_happens": "骗局开始曝光的关键时刻：安然公开承认会计错误，5.86亿美元收益造假，股价暴跌序幕"
+  },
+  "skits": "有，密集使用。高管、员工、审计师、投资者之间的对话，尤其用讽刺对话揭示Mark-to-Market、SPE等复杂会计欺诈手段",
+  "notable": "与视频-02（麦道夫）形成姊妹篇，同为骗局叙事但安然侧重系统性共谋（审计师、银行、监管机构）。引用马克·吐温金句收尾。章节标题使用情感词（Image, Mask, Cracks, Fallout）构建戏剧弧线。"
+}

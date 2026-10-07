@@ -1,0 +1,46 @@
+{
+  "id": "视频-27",
+  "title": "Ozempic Explained Like You're 5",
+  "date": "2026-07-31",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "ELI5机制科普",
+  "topic_tags": ["Ozempic", "减肥药", "生物科技", "GLP-1", "医药伦理"],
+  "hook_type": "问题式+场景式",
+  "structure_pattern": "机制拆解+时间线",
+  "source_types": ["科学研究历史", "药物开发过程", "临床试验数据", "市场供需现象", "虚构情景对话", "类比（蜥蜴毒液、夜店比喻）"],
+  "word_count": 1842,
+  "duration": "12:41",
+  "views": 120252,
+  "chapters": [
+    {"t": "0:00", "title": "开篇：减肥为何如此困难"},
+    {"t": "1:37", "title": "希拉毒蜥与GLP-1的发现"},
+    {"t": "3:44", "title": "Novo Nordisk的217次失败"},
+    {"t": "6:47", "title": "临床试验的震撼结果"},
+    {"t": "9:41", "title": "供应短缺与灰色市场"}
+  ],
+  "hook": {
+    "quote": "This is OMIC, the drug that can make people lose this much weight with just one injection a week. But how does it actually work? Is it truly safe? And what happens when people stop taking it?",
+    "length_seconds": 13,
+    "devices": ["三连问", "视觉冲击（减肥效果）", "直接切入核心疑问"]
+  },
+  "first_turn": {
+    "t": "0:45",
+    "quote": "Because the moment you start eating less, your body says, 'We are under attack. Release the hunger.' Your metabolism slows down. Your body starts treating every calorie like it's the last helicopter out of Saigon."
+  },
+  "sponsor": {
+    "start": "4:18",
+    "end": "5:18",
+    "brand": "ZocDoc",
+    "segue_quote": "But now it's a good enough time for a quick ad break. You know what's weird? I'll spend 3 hours researching whether a $20 gadget is worth buying. But the moment I need to book a doctor's appointment, suddenly my brain goes, 'Ah, tomorrow.'",
+    "return_quote": "Okay, back to Novo. The costs keep growing and the confidence shrinking."
+  },
+  "ending_type": "悬念+未来展望",
+  "ending_quote": "By 2025, the chaos had settled. Supply caught up. The gray market collapsed and quietly without anyone declaring it, the conversation had moved on. If hunger could be rewritten, what else could? As Brian Johnson said, 'We might be the first generation that doesn't die.'",
+  "heat_peak": {
+    "t": "5:14",
+    "what_happens": "广告后即将揭晓Novo如何解决217次失败后的分子稳定性问题"
+  },
+  "skits": "有 / 大量科学家/工程师对话，再现研发过程；药房场景展示供应短缺的伦理困境（现金vs保险排队）",
+  "notable": "用夜店VIP比喻解释复杂生化机制（albumin与fatty acid）；药房场景的道德张力强烈；结尾引向更宏大的生命议题"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "视频-24",
+  "title": "The Greatest Slave System Ever Created",
+  "date": "2026-06-28",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["劳动控制史", "消费主义", "资本主义批判", "社会控制", "货币系统", "意识形态"],
+  "hook_type": "问题式+场景式",
+  "structure_pattern": "时间线+机制拆解",
+  "source_types": ["历史演进逻辑", "社会学理论（马克斯·韦伯、马克思）", "战后经济史", "类比（奴隶制vs现代消费主义）", "哲学思辨"],
+  "word_count": 1767,
+  "duration": "12:17",
+  "views": 51422,
+  "chapters": [
+    {"t": "0:00", "title": "Every Way Humans Forced People to Work"},
+    {"t": "6:06", "title": "The Invention That Made People Work Willingly"},
+    {"t": "8:36", "title": "The One-Time Workers Actually Got a Fair Deal"},
+    {"t": "10:25", "title": "The System No One Realizes They're Trapped In"}
+  ],
+  "hook": {
+    "quote": "Close your eyes. You're a ruling elite, extremely powerful. The small minority group that actually controls how the world runs. Now open them. You have millions of people. You need them to wake up every morning and work. Not sometimes. Not when they feel like it. Every single day for their entire lives. How do you do it?",
+    "length_seconds": 24,
+    "devices": ["第二人称代入（You're...）", "思想实验", "控制者视角", "问题式悬念"]
+  },
+  "first_turn": {
+    "t": "1:27",
+    "quote": "So rulers discovered something that changed everything. People don't work hard because they're forced. People work hard when they believe their work matters."
+  },
+  "sponsor": {
+    "start": "4:23",
+    "end": "5:22",
+    "brand": "Cape (隐私手机运营商)",
+    "segue_quote": "No objections to a quick ad break, though. Right now, AT and T, Verizon, T-Mo are doing exactly what Spain did, taking everything and calling it a service.",
+    "return_quote": "Now back to the video."
+  },
+  "ending_type": "悬念+反讽",
+  "ending_quote": "A consumer doesn't know. Worse, they chose this. No one forces you. You will never rebel against a system you voluntarily participate in and find pleasurable. The chains are invisible, self-imposed, and comfortable.",
+  "heat_peak": {
+    "t": "未提供",
+    "what_happens": "视频-24热度数据缺失，可能是广告段落或消费主义批判的核心论述段落"
+  },
+  "skits": "有 - 多组对话：奴隶主与奴隶、殖民者的自我辩护演说、战后老板与工人关于利润分配的争执、马克思的预言被嘲笑",
+  "notable": "元叙事结构：将统治阶级视角显性化（'You're a ruling elite'），揭示历史上劳动控制系统的演进逻辑；从物理奴隶制→战争→宗教→民族主义→货币→消费主义的递进；核心论点：消费主义是'完美奴隶制'因其自愿性；战后1950-70年代被描述为唯一工人获胜时期；黑色幽默贯穿（希腊神话吐槽、殖民话术模仿）"
+}

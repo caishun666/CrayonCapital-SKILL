@@ -1,0 +1,45 @@
+{
+  "id": "视频-26",
+  "title": "Epstein Explained Like You're 5",
+  "date": "2026-07-21",
+  "author": "Crayon Capital",
+  "column": "企业泡沫与骗局解密",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["Jeffrey Epstein", "性犯罪", "权力网络", "情报操作", "司法黑幕"],
+  "hook_type": "悬念式+数据式",
+  "structure_pattern": "时间线+机制拆解",
+  "source_types": ["法庭/监管记录", "受害者证词", "新闻报道", "公开史料", "人物关系网络", "情报机构背景"],
+  "word_count": 1998,
+  "duration": "12:32",
+  "views": 54133,
+  "chapters": [
+    {"t": "0:00", "title": "The Ghost"},
+    {"t": "3:30", "title": "The Machine"},
+    {"t": "6:43", "title": "The Shield"},
+    {"t": "9:47", "title": "The Convenient Death"}
+  ],
+  "hook": {
+    "quote": "August 10th, 2019, the most guarded prisoner in America is found dead in his cell. His suicide watch had been lifted. His cellmate was gone. The guards were asleep. And the cameras weren't working.",
+    "length_seconds": 16,
+    "devices": ["悬念堆叠", "反常细节并列", "'This is the story of'开场"]
+  },
+  "first_turn": {
+    "t": "3:26",
+    "quote": "So, where did the money come from? That question is where the story turns dark because Jeffrey Epstein wasn't managing money. He was managing people."
+  },
+  "sponsor": {
+    "start": "5:30",
+    "end": "6:39",
+    "brand": "Incogni",
+    "segue_quote": "Does that prove Epstein was working for Israel's intelligence? Well, we can't say for sure, but what we can verify with absolute certainty is we're sponsored by Incogn.",
+    "return_quote": "Now, let's get back to the part where this whole scandal was nearly exposed."
+  },
+  "ending_type": "悬念+呼吁",
+  "ending_quote": "So, by now, Epstein is dead. Gizlin is in prison. But the people who flew on that plane, who went to that island, who knew what was happening and said nothing, they're still out there, still rich, still powerful, still untouchable. As a wise man once said, 'In this life, good people are often treated as though they were wicked, and wicked people are often treated as though they were good.'",
+  "heat_peak": {
+    "t": "6:39",
+    "what_happens": "广告结束，承诺回到丑闻曝光部分"
+  },
+  "skits": "有 / 再现警察与检察官的对话（儿童vs妓女的争论）、法庭证词场景、Acosta的辩解等",
+  "notable": "罕见的深度犯罪叙事，结构清晰（Ghost-Machine-Shield-Death四幕）；大胆指向情报机构；悬念保持到最后；用冷静叙述增强恐怖感"
+}

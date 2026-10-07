@@ -1,0 +1,45 @@
+{
+  "id": "视频-14",
+  "title": "Palantir Technologies Explained Like You're 5",
+  "date": "2026-01-10",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "ELI5机制科普",
+  "topic_tags": ["Palantir", "AI与监控", "军事科技", "数据权力"],
+  "hook_type": "悬念式+数据式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["公开史料", "公司发展记录", "新闻报道", "虚构情景对话", "类比"],
+  "word_count": 2195,
+  "duration": "15:18",
+  "views": 950852,
+  "chapters": [
+    {"t": "0:00", "title": "The Origin: Born in the Shadows"},
+    {"t": "3:37", "title": "Into the Belly of the Beast"},
+    {"t": "8:23", "title": "Going Corporate: Surveillance for Hire"},
+    {"t": "11:43", "title": "Empire, Ethics, and the Endgame"}
+  ],
+  "hook": {
+    "quote": "Born from the ashes of 9/11 and funded by the CIA. One company built an AI to see everything and everyone. It tracks wars, borders, pandemics, and profits. Governments use it. Corporations depend on it. And most people don't even know it exists. This is Palunteer, the most dangerous AI company in the world.",
+    "length_seconds": 25,
+    "devices": ["悬念堆叠", "反差冲击", "'most people don't even know'恐惧感", "权力不对称"]
+  },
+  "first_turn": {
+    "t": "0:46",
+    "quote": "How the hell did we not see it coming? The US had all the data. Multiple agencies had pieces of the puzzle, but no one connected the dots. There was no single pane of glass."
+  },
+  "sponsor": {
+    "start": "4:25",
+    "end": "5:55",
+    "brand": "Incogni",
+    "segue_quote": "Now, Palanteer built this technology to find enemies of the state. But the terrifying reality is you don't need to be a target of the CIA for your data to be mapped, tracked, and sold.",
+    "return_quote": "Now, back to the video. The promise had become a product, and for once in military tech history, the troops wanted the new software."
+  },
+  "ending_type": "悬念+反讽金句",
+  "ending_quote": "It began with a promise to stop the next 9/11, a tool to protect, not to rule. But over time, the mission blurred and now it helps shape the world it once tried to defend.",
+  "heat_peak": {
+    "t": "0:04",
+    "what_happens": "开场钩子的核心句：CIA资助、AI监控一切、大多数人不知道它的存在"
+  },
+  "skits": "有 — 军方官员、工程师、CEO的对话片段，用于展示权力斗争和道德困境，尤其是'我们只是造锤子'的责任推诿对话",
+  "notable": "ELI5系列但保持成人化的政治敏感度，黑盒算法的道德困境被正面呈现而非回避，'Oracle of Orwell'等外部批评被直接引用，叙事从反恐正义逐步滑向权力失控的弧线设计精准"
+}

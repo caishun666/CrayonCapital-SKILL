@@ -1,0 +1,39 @@
+{
+  "id": "视频-07",
+  "title": "The Great Depression Explained Like You’re 5",
+  "date": "2025-08-15",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "宏观历史综述",
+  "topic_tags": ["大萧条", "1929股灾", "保证金投机", "银行挤兑", "罗斯福新政", "美国经济史"],
+  "hook_type": "场景式+数据式+问题式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["公开史料", "历史统计数据", "人物原话", "虚构情景对话", "类比"],
+  "word_count": 2431,
+  "duration": "16:29",
+  "views": 2840522,
+  "chapters": [
+    {"t": "0:00", "title": "Dancing on a Cliff — The Wild Boom of the 1920s"},
+    {"t": "4:04", "title": "The Day America Fell — Black Tuesday and the Market Collapse"},
+    {"t": "8:01", "title": "A Nation on Its Knees — Breadlines, Dust Storms, and Despair"},
+    {"t": "12:46", "title": "Hope in the Rubble — FDR, the New Deal, and America’s Recovery"}
+  ],
+  "hook": {
+    "quote": "It's the Great Depression. You woke up rich, then went to bed broke. No war, no warning, just a terrifying crash that wiped out $200 billion and sent America spiraling into a decade of hunger and dust. So, what the hell happened?",
+    "length_seconds": 17,
+    "devices": ["第二人称代入（You woke up rich）", "反常识反差（rich→broke 一日之间）", "金额冲击（$200 billion）", "否定式短句节奏（No war, no warning）", "口语化设问（So, what the hell happened?）", "'Let's rewind' 倒带转场"]
+  },
+  "first_turn": {
+    "t": "1:30",
+    "quote": "But while cities are partying, rural America is struggling to even get on the dance floor."
+  },
+  "sponsor": null,
+  "ending_type": "收束+悬念",
+  "ending_quote": "With a nation that had collapsed, choosing piece by piece to rise again. But as America stood back up, it didn't realize that something else was already on the horizon, something darker, louder, global, and this time the whole world would feel it.",
+  "heat_peak": {
+    "t": "3:58",
+    "what_happens": "第一章收尾的反讽句 'But hey, don't worry. It's 1929. What could possibly go wrong?' 紧接第二章开场 'October 29th, 1929. America woke up rich and went to bed broke.'——观众集中回看/跳转到黑色星期二崩盘起点。"
+  },
+  "skits": "有，前密后疏：理发师荐股（'spiritually I'm a tycoon'）、交易员 Patagonia 马甲穿越梗、银行柜员 'Okay, not completely' 等短对话制造笑点；进入饥荒与沙尘暴章节后只剩老兵 'I fought for this country. So did I.' 这类悲情短句，喜剧密度随情绪曲线递减。",
+  "notable": "全批情绪曲线最鲜明的一集：前两章是现代梗类比密集的喜剧腔（'Jazz music becomes the Wi-Fi of the 20s'），第三章切换为文学化悲怆排比（'Behind every statistic was a name'），第四章转温情复苏；开场金句 'woke up rich... went to bed broke' 在 4:06 原样复用，结尾以二战预告做系列钩子。"
+}

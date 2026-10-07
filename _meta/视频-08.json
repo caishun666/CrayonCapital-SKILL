@@ -1,0 +1,39 @@
+{
+  "id": "视频-08",
+  "title": "Theranos Scandal Explained Like You're 5",
+  "date": "2025-09-08",
+  "author": "Crayon Capital",
+  "column": "企业泡沫与骗局解密",
+  "article_type": "骗局/丑闻叙事",
+  "topic_tags": ["Theranos", "伊丽莎白·霍姆斯", "硅谷造假", "血液检测", "吹哨人", "企业欺诈"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "起-盛-衰三幕+时间线",
+  "source_types": ["新闻报道", "法庭/监管记录", "人物原话", "员工证言", "公司估值数据", "虚构情景对话", "类比"],
+  "word_count": 2519,
+  "duration": "16:21",
+  "views": 626735,
+  "chapters": [
+    {"t": "0:00", "title": "The Dream: How It All Began"},
+    {"t": "4:31", "title": "The Illusion: Behind Closed Doors"},
+    {"t": "8:51", "title": "The Exposure: Cracks Go Public"},
+    {"t": "12:48", "title": "The Collapse: Trial, Verdict, and Aftermath"}
+  ],
+  "hook": {
+    "quote": "One drop of blood, 200 tests, no needles, no pain. That was the promise that captivated Silicon Valley. The problem, the machine didn't work, patients got false diagnosis, and investors threw $700 million at it.",
+    "length_seconds": 24,
+    "devices": ["四连短语节奏（One drop / 200 tests / no needles / no pain）", "承诺-现实反差（'The problem,'）", "金额冲击（$700 million）", "'Anyway,' 冷幽默转折", "'This is the story of' 句式"]
+  },
+  "first_turn": {
+    "t": "2:16",
+    "quote": "But here's the thing. She never explained how it would actually work."
+  },
+  "sponsor": null,
+  "ending_type": "收束+回扣开头+反讽金句",
+  "ending_quote": "She believed her own hype. And for a while, so did everyone else. But in the end, extraordinary claims require extraordinary evidence. And Theranos never had any.",
+  "heat_peak": {
+    "t": "0:05",
+    "what_happens": "开场承诺被当场推翻：'That was the promise that captivated Silicon Valley. The problem, the machine didn't work, patients got false diagnosis...'；并列高峰 8:48 是第三章入口 'Every lie eventually meets its truth.'"
+  },
+  "skits": "有，全批最密集之一：镜子前练低沉嗓音、童年崇拜爱迪生（'You know he electrocuted elephants, right?'）、教授拒绝、投资人追问得到 'Advanced science'、Tyler 与祖父的争执、法庭 'Ma'am, we have recordings.'——用来嘲讽人设表演并把吹哨人的道德冲突戏剧化。",
+  "notable": "'假低音' 被做成贯穿全片的 running gag（0:46 镜子→1:32 教授→14:26 法庭），喜剧回扣兼作人设揭穿；笑点集中在第一章，涉及病理学家自杀、HIV 误诊时语气立即收敛为严肃陈述，'anomalies' vs 'people's lives' 的内外对照是全片道德支点。"
+}

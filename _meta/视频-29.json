@@ -1,0 +1,49 @@
+{
+  "id": "视频-29",
+  "title": "TSMC Explained Like You're 5",
+  "date": "2026-08-22",
+  "author": "Crayon Capital",
+  "column": "隐形巨头与地缘经济",
+  "article_type": "地缘/体系解读",
+  "topic_tags": ["台积电", "Morris Chang", "半导体", "地缘政治", "供应链"],
+  "hook_type": "场景式+悬念式",
+  "structure_pattern": "时间线+地缘推演",
+  "source_types": ["公司历史", "人物传记", "产业分析", "地缘政治推演", "具体金额数据", "虚构情景对话"],
+  "word_count": 2947,
+  "duration": "20:34",
+  "views": 195453,
+  "chapters": [
+    {"t": "0:00", "title": "开篇：台湾的200万美元机器"},
+    {"t": "0:58", "title": "Morris Chang的战乱童年"},
+    {"t": "3:57", "title": "1987年：纯代工模式诞生"},
+    {"t": "7:56", "title": "2008金融危机与Morris回归"},
+    {"t": "10:09", "title": "Apple的Project Aelia"},
+    {"t": "14:05", "title": "Intel的失败与TSMC垄断"},
+    {"t": "14:50", "title": "芯片短缺与地缘威胁"},
+    {"t": "18:46", "title": "美国亚利桑那建厂困境"}
+  ],
+  "hook": {
+    "quote": "Right now, somewhere in Taiwan, a machine the size of a school bus is printing circuits thinner than a strand of DNA. It costs $200 million. There are only a handful of them on Earth. And almost all of them are in one place, 100 miles from the Chinese coastline.",
+    "length_seconds": 20,
+    "devices": ["场景可视化", "金额冲击", "地缘张力", "稀缺性强调"]
+  },
+  "first_turn": {
+    "t": "3:57",
+    "quote": "Here's the thing. The chip world in 1985 only works one way. Companies like Intel, Texas Instruments, Samsung. They design and manufacture their own chips. It's called the IDM model, integrated device manufacturer. Everyone did it. It was just how things were done. But Chang said, 'Instead of designing our own chips, let's just manufacture chips for other companies.'"
+  },
+  "sponsor": {
+    "start": "5:29",
+    "end": "6:25",
+    "brand": "Incogni",
+    "segue_quote": "Cheng himself receives no stock, but he took this massive 60% offer from Incogn. Just kidding.",
+    "return_quote": "So protect yourself. Go to incogn.com/crayon capitalap and use code crayon capital for 60% off. They can't harm you if they can't find you. That's incogn.com/crayon capitalap. Code crayon capital for 60% off. Link in the description. Okay, back to the video."
+  },
+  "ending_type": "收束+反讽金句",
+  "ending_quote": "In an industry spanning continents, trust turned out to be the whole product. As a wise man once said, a leader is best when people barely know he exists. When his work is done, his aim fulfilled, they will say, 'We did it ourselves.'",
+  "heat_peak": {
+    "t": "6:53",
+    "what_happens": "广告结束后立即进入TSMC早期客户获取和90年代扩张的关键时刻"
+  },
+  "skits": "有 / 大量对话：Morris与台湾政府、董事会争论、Apple高管内部讨论、Intel失败场景等",
+  "notable": "地缘政治视角突出，详细分析中国入侵台湾的三种选项；Morris两次退休-回归形成戏剧性；结尾老子名言升华'信任即产品'主题；最长视频之一（20分钟+）"
+}

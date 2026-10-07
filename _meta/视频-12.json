@@ -1,0 +1,38 @@
+{
+  "id": "视频-12",
+  "title": "The AI Bubble Explained Like You're 5",
+  "date": "2025-12-12",
+  "author": "Crayon Capital",
+  "column": "企业泡沫与骗局解密",
+  "article_type": "ELI5机制科普",
+  "topic_tags": ["AI泡沫", "OpenAI", "英伟达GPU", "科技巨头资本开支", "估值与盈利缺口", "泡沫破裂条件"],
+  "hook_type": "场景式+数据式",
+  "structure_pattern": "时间线+机制拆解+对比式",
+  "source_types": ["人物原话", "公司财报数据", "行业预测报告", "新闻报道", "虚构情景对话", "类比"],
+  "word_count": 1653,
+  "duration": "12:13",
+  "views": 471150,
+  "chapters": [
+    {"t": "0:00", "title": "The Day Hype Broke Reality"},
+    {"t": "4:36", "title": "The Math That Makes No Sense"},
+    {"t": "8:45", "title": "The Bubble That Won’t Pop… Yet"}
+  ],
+  "hook": {
+    "quote": "Picture this. The CEO of the most hyped tech company on Earth just admitted his $200 per month subscription loses money on every single customer. Not a little money, not break even with growth potential. Loses money. And Wall Street's response, they valued his company at $500 billion.",
+    "length_seconds": 32,
+    "devices": ["'Picture this' 场景召唤", "金额冲击（$200 / $500 billion / $7 trillion）", "否定递进（Not a little money, not break even... Loses money.）", "反常识反差（每单亏损→高估值）", "历史锚点类比（rudest awakening since 2008）", "'Anyway, welcome to' 冷幽默过渡"]
+  },
+  "first_turn": {
+    "t": "4:30",
+    "quote": "Then somebody asked the uncomfortable question. How much does this actually cost?"
+  },
+  "sponsor": null,
+  "ending_type": "悬念",
+  "ending_quote": "We're not at the explosion. We're at the tightening. The inhale before the scream. The tension before the snap. The episode right before the season finale.",
+  "heat_peak": {
+    "t": "10:29",
+    "what_happens": "第三章回答'泡沫怎么破'：'Short answer is they burst when a real world event forces everyone to stop pretending. And historically, that event usually comes in three forms. One, the money suddenly disappears.'——观众回看的是可迁移的判断框架。"
+  },
+  "skits": "有，高密度：孩子用 Minecraft 讲量子纠缠、Google 高管内部恐慌、遛狗 app 拿 5000 万、Sam 与财务的 hockey stick 对话、版权诉讼 'Well, when you say it like that, it sounds illegal.'——把财务数字和行业心理演成办公室喜剧，缓冲数据密度。",
+  "notable": "批次中唯一'进行时'新闻钩子题材，结构从叙事转为论证：第二章数字最密集，第三章给出'泡沫破裂三种触发'框架但只展开 'One... Two...' 两点；结尾不下结论，用四个 'The X before the Y' 碎片句制造悬念，并以视频-10 互联网泡沫为显性对照。"
+}

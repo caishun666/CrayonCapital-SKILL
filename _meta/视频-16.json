@@ -1,0 +1,45 @@
+{
+  "id": "视频-16",
+  "title": "Xi Jinping Explained Like You're 5",
+  "date": "2026-02-10",
+  "author": "Crayon Capital",
+  "column": "Explained Like You're 5 系列",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["习近平", "中国政治", "权力叙事", "文革与红色家族"],
+  "hook_type": "悬念式+反差式",
+  "structure_pattern": "时间线+起-盛-衰三幕",
+  "source_types": ["公开史料", "历史事件", "政策记录", "虚构情景对话"],
+  "word_count": 3266,
+  "duration": "21:00",
+  "views": 269171,
+  "chapters": [
+    {"t": "0:00", "title": "The Princeling Who Lost Everything"},
+    {"t": "3:38", "title": "The Man in the Cave"},
+    {"t": "9:43", "title": "The Patient Shadow"},
+    {"t": "15:46", "title": "The Red Emperor"}
+  ],
+  "hook": {
+    "quote": "This man controls 1.4 billion people. He commands the world's second superpower and changed the laws so he could rule until he dies. Yet 50 years ago, he was a prince who lost everything and was exiled to a remote village, lived in a dark dirt cave and shovel manure just to stay alive. So how did a boy living in a hole in the ground become the most powerful man on Earth?",
+    "length_seconds": 30,
+    "devices": ["权力规模冲击", "极端反差", "洞穴隐喻", "悬念式问题"]
+  },
+  "first_turn": {
+    "t": "1:35",
+    "quote": "His father made a mistake, or more likely, he fell into a trap. Xi Jongun approved the publication of a novel called The Biography of Liujan, a seemingly harmless story about a communist revolutionary hero. But Mao decided the novel contained hidden criticism of his leadership."
+  },
+  "sponsor": {
+    "start": "4:24",
+    "end": "5:51",
+    "brand": "Okara",
+    "segue_quote": "All it took was one small slip, and she would quickly become a data point in a death registry. To keep your own data point, you can use Okara. When you're researching sensitive geopolitical topics like this, you realize how much of your data is being tracked.",
+    "return_quote": "Successfully, she snuck onto a train, hiding in shadows, heading to the only home he knew, Beijing."
+  },
+  "ending_type": "收束+观点式",
+  "ending_quote": "To his supporters, he is the visionary who restored China's pride and ended a century of humiliation. To his critics, he is an autocrat who destroyed decades of progress toward openness and threw the world into a new cold war. But here is the undeniable truth. Xi Jinping survived the impossible.",
+  "heat_peak": {
+    "t": "5:46",
+    "what_happens": "习近平从北京逃回并被抓捕的情景，'You're a deserter'的指控和拘留中心的审讯场景"
+  },
+  "skits": "有 — 从文革红卫兵、下放干部对话、到党内权力斗争（薄熙来案）、白纸运动抗议者的台词，用于展示每个转折点的权力动态",
+  "notable": "ELI5系列中最长的一集（21分钟），四幕结构清晰对应人生四个阶段；'洞穴'作为核心意象反复出现（物理洞穴→权力真空→心理暗室）；对争议事件（天安门、新疆、香港、白纸运动）的处理保持叙事距离但不回避，用'Critics say... Supporters say...'双重视角呈现"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "视频-11",
+  "title": "How Jeff Bezos Actually Built Amazon",
+  "date": "2025-11-28",
+  "author": "Crayon Capital",
+  "column": "商业帝国与人物传",
+  "article_type": "人物/企业崛起传记",
+  "topic_tags": ["杰夫·贝索斯", "亚马逊", "AWS云计算", "Prime会员", "零售颠覆", "平台垄断"],
+  "hook_type": "数据式+悬念式",
+  "structure_pattern": "时间线",
+  "source_types": ["公开史料/传记", "人物原话", "公司财报数据", "新闻报道", "国会听证", "虚构情景对话", "类比"],
+  "word_count": 3057,
+  "duration": "20:13",
+  "views": 1076291,
+  "chapters": [
+    {"t": "0:00", "title": "Origins of an Obsession"},
+    {"t": "5:24", "title": "The Birth of the Everything Store"},
+    {"t": "10:36", "title": "Rise of the Terminator CEO"},
+    {"t": "15:38", "title": "The Empire Beyond Earth"}
+  ],
+  "hook": {
+    "quote": "This adopted kid built a $2 trillion empire from the passenger seat of a beat up Chevy Blazer. He typed out a business plan during a cross-country drive in 1994. And 30 years later, his company makes $1.2 million every single minute.",
+    "length_seconds": 28,
+    "devices": ["身份反差（adopted kid→$2 trillion）", "具象场景细节（passenger seat of a beat up Chevy Blazer）", "金额冲击按分钟换算（$1.2 million every single minute）", "否定式排除（Not from viral products or flashy ads）", "第二人称代入（even your living room）", "悬念收尾（just as the regulators came knocking, he vanished）"]
+  },
+  "first_turn": {
+    "t": "2:33",
+    "quote": "Everything changed with one number."
+  },
+  "sponsor": null,
+  "ending_type": "回扣开头+悬念",
+  "ending_quote": "The boy who stared at stars and whispered about colonizing the moon. He's still up there plotting humanity's next chapter. This isn't the end of his story. It's just where it gets really interesting.",
+  "heat_peak": {
+    "t": "0:04",
+    "what_happens": "开场数据钩子：'He typed out a business plan during a cross-country drive in 1994. And 30 years later, his company makes $1.2 million every single minute.'——Top3 全部落在 0:04-0:14。"
+  },
+  "skits": "有但全批最少：主要是转述真实台词（老板 'That sounds like a great idea for someone who doesn't already have a good job'、分析师 'They'll bleed money and be dead within a year'）和一次旁白自问自答（'Sitting around refreshing LinkedIn...? Absolutely no.'），人物传记体更依赖旁白而非演绎。",
+  "notable": "全批最长（20:13/3057 词）；人物形象从'可爱怪咖'逐章递进为 'Terminator' 与 'final boss of capitalism'，章节尾反复用 'much more dangerous' 递进；卖家克隆、仓库劳工等争议以 'Amazon denied any wrongdoing' 做形式平衡，但措辞明显偏批判。"
+}

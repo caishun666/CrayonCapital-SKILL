@@ -1,0 +1,15 @@
+# 临时文件
+*.tmp
+*.log
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 非核心文件（保留原始视频笔记但不上传，保持本地完整）
+视频-*.md
+Crayon Capital 档案.md
+博主资产/
+
+# 示例脚本（本地验证用，不上传到仓库）
+NVIDIA-script-*.md
